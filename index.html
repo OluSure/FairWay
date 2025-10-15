@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- keep your build CSS files; CDN used for quick prototyping -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="src/output.css" rel="stylesheet" />
+    <link href="src/input.css" rel="stylesheet" />
+    <title>Fairway.com | Fairway Independent Mortgage Corp, NMLS ID 2289</title>
+  </head>
+  <body class="antialiased text-gray-800">
+    <!-- Header -->
+    <header class="bg-white/90 backdrop-blur-sm sticky top-0 z-50 border-b">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-26">
+          <a href="#" class="flex items-center">
+            <img
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/685d7df9759b22ce67d35f82_404e420d0cf7bb3a5fe79489f9ed3f1d_Fairway%20Home%20Mortgage_logo__Horizontal_Color.avif"
+              alt="Fairway"
+              class="h-14 w-auto"
+            />
+          </a>
+
+          <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+            <a href="#" class="hover:text-green-600">About Us</a>
+            <a href="#" class="hover:text-green-600">Locations</a>
+            <a href="#" class="hover:text-green-600">Loan Products</a>
+            <a href="#" class="hover:text-green-600">Calculators</a>
+            <a href="#" class="hover:text-green-600">Videos</a>
+            <a href="#" class="hover:text-green-600">Careers</a>
+          </nav>
+
+          <div class="bod flex items-center gap-3">
+            <a
+              id="button"
+              href="#"
+              class="md:inline-block px-4 py-2 bg-orange-500 text-white rounded-md text-sm font-semibold hover:bg-orange-600"
+              >Get Started</a
+            >
+
+            <a
+              href="#"
+              class="md:flex items-center text-sm text-gray-700 gap-2"
+            >
+              <img
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/60b8fb458e70e0c75de4b8bf_icon-search.svg"
+                alt=""
+                class="h-6 w-7 block"
+              />
+              <div class="block text-green-600 font-semibold">SEARCH</div>
+            </a>
+
+            <button
+              id="mobile-menu-button"
+              class="md:p-2 rounded-md"
+              aria-label="Open menu"
+            >
+              <svg
+                class="h-6 w-6 text-gray-700"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>MENU
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="md:hidden hidden border-t bg-green-900 text-white">
+        <div class="px-4 py-3 space-y-2">
+          <a class="block py-2 pop" href="#">About Us</a>
+          <a class="block py-2 pop" href="#">Careers at Fairway</a>
+          <a class="block py-2 pop" href="#">Locations</a>
+          <a class="block py-2 pop" href="#">Loan Products</a>
+          <a class="block py-2 pop" href="#">Calculators</a>
+          <a class="block py-2 pop" href="#">Videos</a>
+          <a class="block py-2 pop" href="#">Newsroom</a>
+          <a class="block py-2 pop" href="#">Payment information</a>
+          <a class="block py-2 pop" href="#">Homeownership HUB</a>
+          <a class="block py-2 pop" href="#">Borrower Resources</a>
+          <a class="block py-2 pop" href="#">Contact Corporate</a>
+           <a class="block mt-2 px-4 py-2 bg-orange-600 text-white rounded-md text-center"
+            href="#">Get Started</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="lg:flex bg-white">
+        <div
+          class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-28 lg:py-36 text-center"
+        >
+          <h1
+            class="text-5xl sm:text-7xl lg:text-8xl font-extrabold text-black leading-tight"
+          >
+            ALL ROADS <span
+              class="boi bg-green-900 p-3 text-white px-2 rounded text-transparent bg-clip-text"
+              >LEAD</span>
+            <span
+              class="lot bg-green-500 text-white p-2 rounded-md text-5xl font-bold uppercase tracking-widest"
+              >HOME</span>
+          </h1>
+          <p class="mt-6 max-w-3xl mx-auto text-black text-base sm:text-lg">
+            At Fairway Home Mortgage our goal is to unlock the doors to
+            homeownership for EVERYONE—your dream, our mission. A nationwide
+            network of Loan Officers you can trust with the speed and service
+            you should expect.
+          </p>
+          <div class="mt-8 flex justify-center gap-4">
+            <a
+              href="#"
+              class="px-6 py-3 bg-green-600 text-white rounded-md font-semibold shadow hover:bg-green-700"
+              >Speak to Someone Today!</a
+            >
+          </div>
+        </div>
+       <img
+          src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/681a1508ff5e23ddf0a394d7_hp-feature-img-family-sitting-on-couch.avif"
+          alt="Hero" width="" height=""
+          class="relative inset-0  object-cover brightness-75"
+        />
+      </section>
+
+      <!-- Quick links (3 cards) -->
+      <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <a
+              href="#"
+              class="rounded-lg overflow-hidden border  hover:border-black lg:flex"
+            >
+              <img
+                class="w-full h-48 object-cover"
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864223c3cfce3a421cf09a9_Gemini_Generated_Image_kmx44lkmx44lkmx4%20Large.avif"
+                alt="Find A Location"
+              />
+              <div class="p-5 bg-white">
+                <h3 class="text-lg font-semibold">
+                  Find A <span class="aa text-black lot">Location</span>
+                </h3>
+                <p class="mt-2 text-sm text-gray-600">
+                  Browse our locations by state or find a Loan Officer using the
+                  lookup tool.
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="#"
+              class="lg:flex rounded-lg overflow-hidden border hover:border-black"
+            >
+              <img
+                class="w-full h-48 object-cover"
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642de9239c917bfeea0119_Gemini_Generated_Image_mortgage-calculators.avif"
+                alt="Mortgage Calculators"
+              />
+              <div class="p-5 bg-white">
+                <h3 class="text-lg font-semibold">
+                  Mortgage
+                  <span class="aa lot">Calculators</span>
+                </h3>
+                <p class="mt-2 text-sm text-gray-600">
+                  Check out our selection of calculators to estimate your
+                  possible options.
+                </p>
+              </div>
+            </a>
+
+            <a
+              href="#"
+              class="rounded-lg overflow-hidden border hover:border-black lg:flex"
+            >
+              <img
+                class="w-full h-48 object-cover"
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642f3672817f5ac6e71d00_Gemini_Generated_Image_mortgage-statement.avif"
+                alt="Payment Information"
+              />
+              <div class="p-5 bg-white">
+                <h3 class="text-lg font-semibold">
+                  Payment <span class="aa lot">Information</span>
+                </h3>
+                <p class="mt-2 text-sm text-gray-600">
+                  Get more information on where to make a payment and Fairway
+                  servicing FAQs.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Split feature -->
+      <section class="py-16 bg-green-600">
+        <div
+          class="max-w-7xl rounded-2xl mx-9 items-center mx-auto px-4 sm:px-6 lg:px-8 grid sm:lg:grid-cols-1 gap-8 lg:grid-cols-2 items-center bg-white"
+        >
+                  <div class="rounded-lg overflow">
+            <img
+              class="w-full sm:h-64"
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/681bbf8d8068bd9a45f1783f_ink-splash-with-house.avif"
+              alt="Process"
+            />
+          </div>
+          <div>
+            <p class="text-sm pt-5 font-medium text-green-600">
+              START THE PROCESS HERE
+            </p>
+            <h2 class="mt-4 text-2xl sm:text-3xl font-bold">
+              EXPERIENCE A QUICK, HASSLE-FREE MORTGAGE PRE-APPROVAL PROCESS.            
+            </h2>
+            <p class="mt-9 text-gray-700">
+              Discover how our innovative mortgage solutions can empower your home buying journey. Our streamlined pre-approval process ensures you get the financing you need without the wait. Start your journey to homeownership today with confidence and ease.
+            </p>
+            <a href="#" class="inline-block mt-14 mb-5 text-green-600 font-semibold"
+              >Find A Loan Officer →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature + image -->
+      <section class="py-12">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-8 lg:grid-cols-2 items-center"
+        >
+          <div>
+            <h2 class="text-2xl font-bold">
+              <span class="text-green-600">YOUR HOME AWAITS,
+               </span>EXPLORE FAIRWAY'S LOAN OPTIONS.           
+            </h2>
+            <p class="mt-4 text-gray-700">
+              At Fairway Home Mortgage, we offer a variety of mortgage loan options tailored to meet your needs. Whether you're looking for a conventional, FHA, adjustable-rate, or fixed-rate mortgage, we have the perfect solution for you.
+            </p>
+            <div class="mt-6">
+              <a href="#" class="px-4 py-2 bg-black text-white rounded-md"
+                >View our products</a
+              >
+            </div>
+          </div>
+
+          <div class="group rounded-md overflow-hidden block border-4 border-zinc-950">
+            <img
+              class="w-full h-64 object-cover group-hover:scale-105 transition-transform"
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6839b4b17f9136429f5b94ec_home-sweet-home-doormat-in-front-of-door.avif"
+              alt="Loan Process"
+            />
+            <div class="justify-center m-5">
+              <h1 class="text-4xl font-bold">THE LOAN PROCESS</h1>
+              <p class="text-green-700">LEARN HOW FAIRWAY GETS YOU FROM START TO CLOSING</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Perks -->
+      <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center">MORE THAN JUST A MORTAGE</div>
+          <h1 class="text-3xl md:text-6xl font-extrabold text-gray-900 mb-8 uppercase text-center">
+            The
+            <span class="inline-block bg-green-600 p-3 text-white px-2 rounded lot"
+              >Perks</span
+            >
+            of the Process
+          </h1>
+          <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <div class="bg-white border-2 border-zinc-950 rounded-lg overflow-hidden ">
+              <img class="w-full h-48 object-cover"
+               src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a7a00292d321d45cf42_Fairway-Insurance_Gemini_Generated.avif">
+               <div class="">
+              <h1 class="font-bold text-3xl p-5 text-center uppercase">
+                <span class="text-green-600">Fairway</span> Home Insurance
+              </h1>
+              <p class="mt-3 border-t-2 border-zinc-950 text-sm text-gray-600 p-5 text-center">
+                Streamline the process by getting real time quotes from agents before you close. Bridging the gaps for homeowners, Fairway wants to provide you with the best experience possible from application to closing.
+              </p>
+               </div>
+            </div>
+            <div class="bg-white border-2 border-zinc-950 rounded-lg overflow-hidden">  
+              <img class="w-full h-48 object-cover"
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a76865c864503e95820_FairwayConnect-Service_Gemini_Generated.avif">
+               <div class="">
+              <h4 class="font-bold text-3xl p-5 text-center uppercase">
+                <span class="text-green-600">Fairway</span> Home Connect
+              </h4>
+              <p class="mt-3 border-t-2 border-zinc-950 text-sm text-black p-5 text-center">
+                Have peace of mind knowing that your utilities can be transferred for you when your closing date is confirmed. Fairway makes is easy to connect your utilities or get them transferred over to your new home.
+              </p>
+               </div>
+            </div>
+            <div class="bg-white border-2 border-zinc-950 rounded-lg overflow-hidden">
+              <img class="w-full h-48 object-cover" 
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a764e50c879330d5203_FairwayTitleServices_Gemini_Generated.avif">
+              <div class="">
+              <h1 class="font-bold text-3xl p-5 text-center uppercase">
+                <span class="text-green-600">Fairway</span> Title Services
+              </h1>
+              <p class="mt-3 border-t-2 border-zinc-950 text-sm text-black p-5 text-center">
+                1-2-3 we try to make it easy! From pre-qualification to the full application to the closing at title time. Making the closing process fast, secure, and in step with our award winning customer service we provide each borrower.
+              </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mortgages with purpose -->
+      <section class="py-16 bg-black">
+        <div
+          class="max-w-7xl px-4 sm:px-6 lg:px-9 grid gap-8 lg:grid-cols-2 items-center justify-center lg:ml-999"
+        >
+                  <div class="overflow-hidden">
+            <img
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68653779b3bd7fd0b40f770f_Gemini_Generated_Image_same-sex-couple.avif"
+              alt="Mortgages with purpose"
+              class="object-cover"
+            />
+          </div>
+          <div class="bg-white p-14">
+            <div class="title-small text-sm text-green-700 bg-white font-semibold uppercase">
+              Making an impact every day
+            </div>
+            <h2 class="text-7xl font-bold mt-2 uppercase">
+              <span class="lot inline-block bg-green-600 text-white px-2 rounded uppercase"
+                >Mortgages</span
+              >
+              With A Purpose
+            </h2>
+            <p class="mt-4 text-gray-800">
+              At Fairway, we're committed to providing exceptional mortgage solutions tailored to your needs. Our dedicated loan officers work tirelessly to secure the best options and fastest turn times in the industry.
+            </p>
+            <div class="mt-6 flex gap-4">
+              <a href="#" class="px-4 py-2 bg-green-500 text-gray-900 rounded-md"
+                >About Fairway</a
+              >
+              <a href="#" class="text-green-700 underline text-center"
+                >Fairway In The Community</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Culture & nonprofits -->
+      <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 class="lot text-9xl font-extrabold text-black tracking-tight uppercase">
+            culture
+          </h1>
+          <div class="mt-2 text-xl font-bold uppercase">Meets Commitment</div>
+          <div class="m-12 text-2xl font-bold">At Fairway, people are at the heart of what we do.</div>
+          <p class="mt-6 max-w-3xl mx-auto text-gray-700">
+            Through our nonprofit organizations, Fairway Cares and American Warrior Initiative (AWI), we are able to bring comfort, hope and support to  people within the Fairway community and beyond. Each year both non-profit organizations are able to grow and impact more lives through the generous contributions of Fairway employees.
+          </p>
+        </div>
+      </section>
+
+      <!-- Nonprofit cards -->
+      <section class="py-12">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid gap-6 md:grid-cols-2"
+        >
+          <div class="border-2 border-zinc-950 rounded-lg overflow-hidden">
+            <img
+              class="w-full h-48 object-cover rounded"
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864042b9e4e90c0de27d4ef_louise-thaxton-and-veteran-on-stage.avif"
+              alt="AWI"
+            />
+            <div>
+              <div class="font-bold text-2xl p-5 text-center uppercase">American Warrior Initiative</div>
+              <p class="mt-3 border-t-2 border-zinc-950 text-sm text-black p-5 text-center">
+                AWI is a nonprofit organization backed by Fairway whose mission
+                is to educate, encourage and inspire Americans to give back to
+                our military.
+              </p>
+              <div class="mt-3 text-center">
+                <button
+                  class="r-button px-3 py-2 bg-green-600 text-white rounded"
+                >
+                  Visit Their Website
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-2 border-zinc-950 rounded-lg overflow-hidden">
+            <img
+              class="w-full h-48 object-cover rounded"
+              src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68641ee5216f4cfa80b6401e_Gemini_Generated_Image_fairwaycares%20Large.avif"
+              alt="Fairway Cares"
+            />
+            <div>
+              <div class="font-bold text-2xl p-5 text-center uppercase">Fairway Cares</div>
+              <p class="mt-3 border-t-2 border-zinc-950 text-sm text-black p-5 text-center">
+                Fairway Cares is the charitable arm of Fairway Home Mortgage.
+                For over 20 years, Fairway's nationwide network of employees has
+                demonstrated a deep care for the communities and people they
+                serve.
+              </p>
+              <div class="mt-3 text-center">
+                <button
+                  class="r-button px-3 py-2 bg-green-600 text-white rounded"
+                >
+                  Find Out More
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 text-black">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid gap-8 md:grid-cols-3"
+      >
+      <div class="block p-6 bg-white rounded-lg lg:flex">
+        <div class="text-center align-middle">
+          <img
+            src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/685d7df9759b22ce67d35f82_404e420d0cf7bb3a5fe79489f9ed3f1d_Fairway%20Home%20Mortgage_logo__Horizontal_Color.avif"
+            alt="Fairway"
+            class="h-16 w-auto mb-4"
+          />
+          <div class="flex gap-3">
+            <a href="#" class="p-2 rounded-full bg-gray-800"
+              ><img
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c67b9ed3df1bc0e22e075_facebook-icon-white%20copy.png"
+                alt="Facebook"
+                class="h-5"
+            /></a>
+            <a href="#" class="p-2 rounded-full bg-gray-800"
+              ><img
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c689ef43e1097c2cd7811_instagram-icon-white%20copy.png"
+                alt="Instagram"
+                class="h-5"
+            /></a>
+            <a href="#" class="p-2 rounded-full bg-gray-800"
+              ><img
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c68c0cc1fac45170d2dd4_linkedin-icon-white%20copy.png"
+                alt="LinkedIn"
+                class="h-5"
+            /></a>
+            <a
+              class="p-2 rounded-full bg-gray-800"
+
+              ><img
+                src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c68d3f0c7e54fbe9f8f66_twitter-icon-white%20copy.png"
+                alt="Twitter"
+                class="h-5"
+            /></a>
+          </div>
+        </div>
+
+        <div class="mt-5">
+          <h4 class="font-semibold">Madison Headquarters</h4>
+          <p class="mt-2 text-sm">4750 S. Biltmore Lane, Madison, WI 53718</p>
+          <p class="mt-2 text-sm"><strong>Toll Free:</strong> 866-912-4800</p>
+          <p class="mt-2 text-sm">Monday–Friday, 8:30 a.m.–5:00 p.m. Central</p>
+          <a href="#" class="text-green-500 underline text-sm"
+            >NMLS Consumer Access</a
+          >
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row gap-20">
+        <div class="hover:border-green-500 hover:border-2 p-4">
+          <div class="block group font-semibold border-b-2 border-dotted border-black ">Customer Service</div>
+          <p class="mt-2 text-sm"><strong>Toll Free:</strong> 800-201-7544</p>
+          <div class="space-y-1">
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Contact Customer Service</a
+            >
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Loan Serviced in New York? Click Here</a
+            >
+          </div>
+        </div>
+        <div class="hover:border-green-500 hover:border-2 p-4">
+          <div class="block font-semibold border-b-2 border-dotted border-black">Report Fraud / Suspicious Activity</div>
+          <p class="mt-2 text-sm"><strong>HotLine:</strong> 855-920-0002</p>
+          <div class="space-y-1">
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Report An Incident Online, click here</a
+            >
+          </div>
+          </div>
+          <div class="hover:border-green-500 hover:border-2 p-4">
+          <div class="block font-semibold border-b-2 border-dotted border-black">Complaints</div>
+          <p class="mt-2 text-sm"><strong>Toll Free:</strong> 877-699-0353</p>
+          <div class="space-y-1">
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Submit Complaint</a
+            >
+        </div>
+                  </div>
+        <div class="hover:border-green-500 hover:border-2 p-4">
+
+          <div class="font-semibold border-b-2 border-dotted border-black">Legal Information &amp; Links</div>
+          <p class="mt-2 text-sm"><strong>Toll Free:</strong> 800-201-7544</p>
+          <div class="space-y-1">
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Privacy Policy</a
+            >
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Terms Of Use</a
+            >
+                        <a href="#" class="block text-green-500 text-sm underline"
+              >Legal Disclosures</a
+            >
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Licensing</a
+            >
+            <a href="#" class="block text-green-500 text-sm underline"
+              >Texas Consumer Complaints</a
+            >
+            <a href="#" class="block text-green-500 text-sm underline"
+              >IL Community Reinvestment Notice</a
+            >
+          </div>
+        </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 bg-black">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-sm text-gray-400 flex flex-col md:flex-row justify-between"
+        >
+          <div>
+            ©  Copyright <span id="year"></span> Fairway Independent Mortgage Corporation | NMLS Entity ID #2289 |  <a href="#" class="text-white text-sm underline"
+              >www.nmlsconsumeraccess.org</a
+            >. All Rights reserved.
+          </div>
+          <div class="flex gap-4 mt-3 md:mt-0">
+            <a href="#" class="h-9 w-9"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611d150fccadee3598609f02_NMLSLogo-white-black-p-500.png"></a>
+           <img class="h-9 w-9" src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611d164fcecd69f94c23aee1_new%20eho%20logo%20transparent%20white.png">
+           <img class="h-9 w-9" src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/62c7660b0fd4600f23f86c21_NAHREPcorporatememberLogowhitesmall%20(1).png">
+           <img class="h-9 w-9" src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6584b80be59dcf4099272a66_Womens%20Council%20of%20Realtors_WCR_%20Logo%20cv3.png">
+           <img class="h-9 w-9" src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611d15bc128c5aedf3f47ae1_FIMC_Logo_WHITE_Primary_Icon_Transparent-p-500.png">
+            <img class="h-9 w-9" src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/62c7660b0fd4605b26f86c25_BBB%20Logo%20White.png">
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // mobile menu toggle + year
+      document
+        .getElementById("mobile-menu-button")
+        ?.addEventListener("click", () => {
+          document.getElementById("mobile-menu")?.classList.toggle("hidden");
+        });
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

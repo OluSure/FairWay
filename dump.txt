@@ -1,0 +1,249 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="src/output.css" rel="stylesheet">
+    <link href="src/input.css" rel="stylesheet">
+
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+     <title>Fairway.com | Fairway Independent Mortgage Corp, NMLS ID 2289</title>
+  </head>
+  <body>
+<header>
+    <div class="nav-container">
+        <div class="nav-row"><a href=""><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/685d7df9759b22ce67d35f82_404e420d0cf7bb3a5fe79489f9ed3f1d_Fairway%20Home%20Mortgage_logo__Horizontal_Color.avif" width="Auto" alt="Home" rel="preload"></a>
+            <nav>
+                <div class="main-menu"><a href="">About Us</a></div>
+                <div class="main-menu"><a href="">Locations</a></div>
+                <div class="main-menu"><a href="">Loan Products</a></div>
+                <div class="main-menu"><a href="">Calculators</a></div>
+                <div class="main-menu"><a href="">Videos</a></div>
+                <div class="main-menu"><a href="">Careers</a></div>
+            </nav>
+        <div class="nav-control">
+            <div class="start"><a id="button" type="button" href="">Get Started</a></div></div>
+            <div class="search"><a href=""><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/60b8fb458e70e0c75de4b8bf_icon-search.svg" alt="" class="search-icon"> Search</a></div>
+            <div class="menu"><a href=""><img src="https://www.svgrepo.com/show/459822/menu-alt.svg" alt="" height="24" width="24" class="menu-icon"> Menu</a>
+        </div>
+    </div>
+</header>
+<section>
+    <div class="feature">
+        <div class="feature-title"><h1>ALL ROADS 
+        <span class="stroke">LEAD</span> 
+        <span class="stroke">HOME</span></h1></div>
+        <div class="feature-text"><p>At Fairway Home Mortgage our goal is to unlock the doors to homeownership for EVERYONE—your dream, our mission. A nationwide network of Loan Officers you can trust with the speed and service you should expect when finding a lender to serve your needs.</p></div>
+        <div class="feature-button"><a href="" type="button">Speak to Someone Today!</a></div>
+    </div>
+    <div class="feature-img-area"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/681a1508ff5e23ddf0a394d7_hp-feature-img-family-sitting-on-couch.avif" loading="eager" alt="Mixed race family having a conversation while sitting in their home"></div>
+</section>
+<section>
+    <div class="main-container">
+    </div>
+    <a href="">
+        <div class="item-img"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864223c3cfce3a421cf09a9_Gemini_Generated_Image_kmx44lkmx44lkmx4%20Large.avif" loading="lazy" sizes="(max-width: 1279px) 100vw, 1280px" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864223c3cfce3a421cf09a9_Gemini_Generated_Image_kmx44lkmx44lkmx4%20Large-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864223c3cfce3a421cf09a9_Gemini_Generated_Image_kmx44lkmx44lkmx4%20Large.avif 1280w" alt="Location icon set in the middle of a street in suburban neighborhood" class="card-image"></div>
+        <div class="item-content">
+        <div class="item-label">Find A <span class="scripted-text">Location</span></div>
+        <div>Browse our locations by state or find a Loan Officer using the lookup tool.</div>
+        </div>
+    </a>
+    <a href="">
+        <div class="item-img"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642de9239c917bfeea0119_Gemini_Generated_Image_mortgage-calculators.avif" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642de9239c917bfeea0119_Gemini_Generated_Image_mortgage-calculators-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642de9239c917bfeea0119_Gemini_Generated_Image_mortgage-calculators-p-800.avif 800w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642de9239c917bfeea0119_Gemini_Generated_Image_mortgage-calculators.avif 2048w" alt="Person touching buttons on a large calculator on glass panel" class="card-image"></div>
+        <div class="item-content"><div class="item-label">Mortgage <span class="scripted-text">Calculators</span></div><div>Check out our selection of calculators to estimate your possible options.</div></div>
+    </a>
+    <a href="">
+        <div class="item-img"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642f3672817f5ac6e71d00_Gemini_Generated_Image_mortgage-statement.avif" loading="lazy" width="Auto" height="Auto" alt="Stack of mail on an entryway table with the top letter that says mortgage statement" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642f3672817f5ac6e71d00_Gemini_Generated_Image_mortgage-statement-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68642f3672817f5ac6e71d00_Gemini_Generated_Image_mortgage-statement.avif 1280w" sizes="(max-width: 1279px) 100vw, 1280px" class="card-image"></div>
+        <div class="item-content"><div class="item-label">Payment <span class="scripted-text">Information</span></div><div>Get more information on where to make a payment and Fairway servicing FAQ's.</div></div>
+    </a>
+</section>
+<section>
+    <div class="main-container-2">
+<div class="split-card">
+    <div class="split-col-img">
+    <img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/681bbf8d8068bd9a45f1783f_ink-splash-with-house.avif" loading="lazy" sizes="(max-width: 850px) 100vw, 850px" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/681bbf8d8068bd9a45f1783f_ink-splash-with-house-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/681bbf8d8068bd9a45f1783f_ink-splash-with-house.avif 850w" alt="Ink blot masked image of beautiful home with winding sidewalk and sun beaming on the front lawn" class="overlay-image">
+    </div>
+<div class="split-col-content">
+    <div class="title-small">Start The Process Here</div>
+    <h2>Experience a quick, hassle-free mortgage pre-approval process.</h2>
+    <p>Discover how our innovative mortgage solutions can empower your home buying journey. Our streamlined pre-approval process ensures you get the financing you need without the wait. Start your journey to homeownership today with confidence and ease.</p>
+    <a href="" class="text-link">Find A Loan Officer</a>
+</div>
+    </div>
+        </div>
+</section>
+<section>
+    <div class="main-container-3">
+        <div class="feature-flex">
+            <div class="feature-billboard-content">
+                <div class="w-layout-vflex feature-content-flex-box">
+                    <h2><span class="green-type">Your home awaits,</span> Explore Fairway's loan options.</h2>
+                    <p>At Fairway Home Mortgage, we offer a variety of mortgage loan options tailored to meet your needs. Whether you're looking for a conventional, FHA, adjustable-rate, or fixed-rate mortgage, we have the perfect solution for you.</p>
+                    <div class="button-flex-container">
+                        <a 
+                        href="" class="button bg-primary-3">View our products </a>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-billboard-img-area">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="card-content-title-area">
+                            <div class="medium-title">The Loan Process</div>
+                            <div class="section-title-small">Learn How Fairway gets you from start to closing</div>
+                        </div>
+                        <div class="card-content-img">
+                            <img class="card-image" src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6839b4b17f9136429f5b94ec_home-sweet-home-doormat-in-front-of-door.avif" width="Auto" alt="Front door of a home with welcome mat that says Home Sweet Home" style="transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;" sizes="(max-width: 1279px) 100vw, 1280px" loading="lazy" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6839b4b17f9136429f5b94ec_home-sweet-home-doormat-in-front-of-door-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6839b4b17f9136429f5b94ec_home-sweet-home-doormat-in-front-of-door-p-800.avif 800w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6839b4b17f9136429f5b94ec_home-sweet-home-doormat-in-front-of-door.avif 1280w">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+   <section>
+    <div class="main-container-4">
+        <h1 class="xl-title">The <span class="boxed-text">Perks</span> of the Process</h1>
+        <div class="all-card">
+            <div class="card">
+                <div class="card-content">
+                    <div class="card-content-title-area">
+                        <span class="green-type">Fairway</span>  Home Insurance
+                    </div>
+                    <div class="card-content-txt">
+                        <div>Streamline the process by getting real time quotes from agents before you close. Bridging the gaps for homeowners, Fairway wants to provide you with the best experience possible from application to closing.</div>
+                    </div>
+                    <div class="card-img">
+                        <img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a7a00292d321d45cf42_Fairway-Insurance_Gemini_Generated.avif" sizes="(max-width: 800px) 100vw, 800px" width="Auto" alt="Split image of a home with one side displaying destruction and the other side showing the house in perfect shape" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a7a00292d321d45cf42_Fairway-Insurance_Gemini_Generated-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a7a00292d321d45cf42_Fairway-Insurance_Gemini_Generated.avif 800w" class="card-image">
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <div class="card-content-title-area">
+                        <span class="green-type">Fairway</span>
+                         Home Connect
+                    </div>
+                    <div class="card-content-txt">
+                        <div>Have peace of mind knowing that your utilities can be transferred for you when your closing date is confirmed. Fairway makes is easy to connect your utilities or get them transferred over to your new home.</div>
+                    </div>
+                    <div class="card-img">
+                        <img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a76865c864503e95820_FairwayConnect-Service_Gemini_Generated.avif" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a76865c864503e95820_FairwayConnect-Service_Gemini_Generated-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a76865c864503e95820_FairwayConnect-Service_Gemini_Generated.avif 800w" alt="Home at night with neon icons displaying home services that can be moved when your loan closes" class="card-image">
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <div class="card-content-title-area">
+                        <span class="green-type">Fairway</span>
+                         Title Services
+                    </div>
+                    <div class="card-content-txt">
+                        <div>1-2-3 we try to make it easy! From pre-qualification to the full application to the closing at title time. Making the closing process fast, secure, and in step with our award winning customer service we provide each borrower.</div>
+                    </div>
+                    <div class="card-img">
+                        <img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a764e50c879330d5203_FairwayTitleServices_Gemini_Generated.avif" loading="lazy" sizes="(max-width: 800px) 100vw, 800px" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a764e50c879330d5203_FairwayTitleServices_Gemini_Generated-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68810a764e50c879330d5203_FairwayTitleServices_Gemini_Generated.avif 800w" alt="Couple who is shaking hands after closing their loan at the title service company" class="card-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   </section>
+   <section>
+    <div class="main-container-5">
+        <div class="image">
+            <img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68653779b3bd7fd0b40f770f_Gemini_Generated_Image_same-sex-couple.avif" loading="lazy" width="Auto" sizes="(max-width: 1279px) 100vw, 1280px" alt="Same sex couple who is watching their son play in the yard with their family dog, sun beams down" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68653779b3bd7fd0b40f770f_Gemini_Generated_Image_same-sex-couple-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68653779b3bd7fd0b40f770f_Gemini_Generated_Image_same-sex-couple-p-800.avif 800w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68653779b3bd7fd0b40f770f_Gemini_Generated_Image_same-sex-couple.avif 1280w" class="card-image">
+        </div>
+        <div class="content">
+            <div class="title-small">Making an impact every day</div>
+            <h2 class="xl-title"><span class="boxed-text">Mortgages</span> With A Purpose</h2>
+            <p>At Fairway, we're committed to providing exceptional mortgage solutions tailored to your needs. Our dedicated loan officers work tirelessly to secure the best options and fastest turn times in the industry.</p>
+            <div class="w-layout-hflex button-flex-container">
+                <a href="" type="button" class="w-button">About Fairway</a><a href="" class="text-link">Fairway In The Community</a>
+            </div>
+        </div>
+    </div>
+   </section>
+   <section>
+    <div class="main-container-6">
+        <div class="vertical-flex-box"><h1 class="ultra-large-title">culture</h1><div class="medium-title text-spacing-small">Meets Commitment</div></div>
+        <div class="large-text highight-text-green">At Fairway, people are at the heart of what we do.</div>
+        <p>Through our nonprofit organizations, Fairway Cares and American Warrior Initiative (AWI), we are able to bring comfort, hope and support to &nbsp;people within the Fairway community and beyond. Each year both non-profit organizations are able to grow and impact more lives through the generous contributions of Fairway employees.</p>
+    </div>
+   </section>
+   <section>
+    <div class="main-container-7">
+            <div class="card">
+                <div class="card-content">
+                    <div class="card-content-title-area">
+                        <span class="medium">American Warrior Initiative</span>
+                    </div>
+                    <div class="card-content-txt">
+                        <p>American Warrior Initiative (AWI) is a nonprofit organization backed by Fairway whose mission is to educate, encourage and inspire Americans to give back to our military.</p>
+                        <div><button class="r-button">Visit Their Website</button></div>
+                    </div>
+                    <div class="card-img">
+                        <img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864042b9e4e90c0de27d4ef_louise-thaxton-and-veteran-on-stage.avif" loading="lazy" width="Auto" sizes="(max-width: 1024px) 100vw, 1024px" alt="Recent AWI event picture with Louise Thaxton and elderly veteran" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864042b9e4e90c0de27d4ef_louise-thaxton-and-veteran-on-stage-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/6864042b9e4e90c0de27d4ef_louise-thaxton-and-veteran-on-stage.avif 1024w" class="card-image">
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <div class="card-content-title-area">
+                        <span class="medium">Fairway Cares</span>
+                    </div>
+                    <div class="card-content-txt">
+                        <p>Fairway Cares is the charitable arm of Fairway Home Mortgage. For over 20 years, Fairway's nationwide network of employees has demonstrated a deep care for the communities and people they serve. </p>
+                        <div><button class="r-button">Find Out More</button></div>
+                    </div>
+                    <div class="card-img">
+                        <img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68641ee5216f4cfa80b6401e_Gemini_Generated_Image_fairwaycares%20Large.avif" loading="lazy" width="Auto" sizes="(max-width: 1279px) 100vw, 1280px" alt="One person handing a gift with green bow on top to another to represent FairwayCares" srcset="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68641ee5216f4cfa80b6401e_Gemini_Generated_Image_fairwaycares%20Large-p-500.avif 500w, https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/68641ee5216f4cfa80b6401e_Gemini_Generated_Image_fairwaycares%20Large.avif 1280w" class="card-image">
+                    </div>
+                </div>
+            </div>
+    </div>
+   </section>
+   <section>
+    <div class="main-container-8">
+        <div class="testimonial"></div>
+    </div>
+   </section>
+   <footer>
+    <div class="footer-right">
+        <div class="footer-home">
+        <div class="footer-logo"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/685d7df9759b22ce67d35f82_404e420d0cf7bb3a5fe79489f9ed3f1d_Fairway%20Home%20Mortgage_logo__Horizontal_Color.avif" loading="lazy" alt="">
+        </div>
+    
+    <div class="sm_icons">
+        <a href="" class="sm-icon-link w-inline-block"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c67b9ed3df1bc0e22e075_facebook-icon-white%20copy.png" loading="lazy" width="30" alt="Facebook Icon" class="sm-icon"></a>
+        <a href="" class="sm-icon-link w-inline-block"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c689ef43e1097c2cd7811_instagram-icon-white%20copy.png" loading="lazy" width="30" alt="Instagram Icon" class="sm-icon"></a>
+        <a href="" class="sm-icon-link w-inline-block"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c68c0cc1fac45170d2dd4_linkedin-icon-white%20copy.png" loading="lazy" width="30" alt="LinkedIn Icon" class="sm-icon"></a>
+        <a href="https://twitter.com/FairwayMC" class="sm-icon-link w-inline-block"><img src="https://cdn.prod.website-files.com/60b8fb458e70e017cee4b863/611c68d3f0c7e54fbe9f8f66_twitter-icon-white%20copy.png" loading="lazy" width="30" alt="X formerly known as Twitter" class="sm-icon"></a>
+    </div>
+        </div>
+    
+    <div class="footer-home-2">
+        <div>
+            <strong>Madison Headquarters Location</strong></div>
+            <div>4750 S. Biltmore Lane, Madison, WI 53718<br><strong>Toll Free:</strong> 866-912-4800</div>
+            <div>Monday–Friday, 8:30 a.m.–5:00 p.m. Central</div>
+            <a href="" class="link footer-menu-link">NMLS Consumer Access</a>
+        </div>
+    </div>
+</div> 
+
+    <div class="footer-left">
+        <div class="w-layout-hflex h-flex">
+            <div><div class="footer-menu-header">Customer Service</div><div class="footer-menu-text"><strong>Toll Free:</strong> <span>800-201-7544</span></div><a href="" class="link footer-menu-link">Contact Customer Service</a><a href="" class="link footer-menu-link">Loan Serviced in New York? Click Here</a></div></div>
+           
+            <div><div class="footer-menu-header">Report Fraud / Suspicious Activity</div><div class="footer-menu-text"><strong>Hotline:</strong> <span>855-920-0002</span></div><a href="" class="link footer-menu-link">Report An Incident Online, click here</a></div></div>
+            
+            <div><div class="footer-menu-header">Complaints</div><div class="footer-menu-text"><strong>Toll Free:</strong> <span>877-699-0353</span></div><a href="#" class="link footer-menu-link">Submit Complaint</a></div></div></footer></div>
+            
+            <div class="footer-left-lower-menu">
+                <div class="footer-menu-header">Legal Information &amp; Links</div>
+                <div class="footer-links"><a href="" class="link footer-menu-link">Privacy Policy</a><a href="" class="link footer-menu-link">Terms Of Use</a><a href="" class="link footer-menu-link">Legal Disclosures</a><a href="" class="link footer-menu-link">Licensing</a><a href="" class="link footer-menu-link">Texas Consumer Complaints</a><a href="#" class="link footer-menu-link">IL Community Reinvestment Notice</a></div>
+            </div>
+        </div>
+    </div>
+   </footer>
